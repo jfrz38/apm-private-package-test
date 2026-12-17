@@ -1,0 +1,10 @@
+name: apm-private-package-test
+version: 0.1.0
+description: Local smoke test for installing private agent tooling with APM.
+targets:
+  - copilot
+  - opencode
+  - codex
+dependencies:
+  apm:
+    - jfrz38/ai-tooling

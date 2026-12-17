@@ -1,0 +1,12 @@
+/apm_modules/
+/apm.lock.yaml
+/.agents/
+/.github/
+/.claude/
+/.codex/
+/.opencode/
+/.gitattributes
+
+
+# APM dependencies
+apm_modules/
